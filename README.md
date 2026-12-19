@@ -21,8 +21,11 @@
     <a href="mailto:monzoor.abdullah@northsouth.edu">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
-    <a href="https://monzoor-elahi.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-100000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <a href="https://ishat.me/">
+      <img src="https://img.shields.io/badge/Portfolio-100000?style=for-the-badge&logo=vercel&logoColor=white" alt="Monzoor Elahi’s portfolio on Monzoor Island"/>
+    </a>
+    <a href="https://portfolio.ishat.me/">
+      <img src="https://img.shields.io/badge/Selected_Work-100000?style=for-the-badge" alt="Selected work by Monzoor Elahi"/>
     </a>
   </p>
 </div>
